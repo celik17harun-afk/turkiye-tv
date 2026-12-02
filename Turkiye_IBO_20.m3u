@@ -43,6 +43,16 @@ https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 https://ciner-live.daioncdn.net/ht-spor/ht-spor_1080p.m3u8
 #EXTINF:-1 group-title="03 - SPOR",beIN Sports Haber - 01
 https://beinsports-live.daioncdn.net/beinsportshaber/beinsportshaber.m3u8
+#EXTINF:-1 group-title="03 - SPOR",TRT Spor Yıldız - 01
+https://tv-trtspor2.live.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="03 - SPOR",Sports TV - 01
+https://live.sportstv.com.tr/hls/low/sportstv.m3u8
+#EXTINF:-1 group-title="03 - SPOR",Sports TV - 02
+https://live.sportstv.com.tr/hls/low/sportstv_hd/index.m3u8
+#EXTINF:-1 group-title="03 - SPOR",Sports TV - 03
+https://live.sportstv.com.tr/hls/low/sportstv_fhd/index.m3u8
+#EXTINF:-1 group-title="03 - SPOR",Ekol Sports - 01
+https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
 #EXTINF:-1 group-title="04 - FİLM & DİZİ",TRT 2
 https://tv-trt2.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 group-title="06 - ÇOCUK",Minika Çocuk
